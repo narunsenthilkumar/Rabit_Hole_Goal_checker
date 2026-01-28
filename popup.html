@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rabbit Hole Preventer</title>
+  <style>
+    body {
+      width: 350px;
+      height: 400px;
+      margin: 0;
+      padding: 0;
+      font-family: 'Outfit', sans-serif;
+      background: #0f172a;
+      color: white;
+      display: flex;
+      flex-direction: column;
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css"> 
+  <!-- Using same styles.css for consistency but we might need scoped overrides -->
+  <style>
+    /* Popup specific overrides */
+    .rhp-container-popup {
+      padding: 24px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .status-active {
+      color: #818cf8;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+    .status-idle {
+      color: #94a3b8;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="rhp-container-popup">
+    <h1 class="rhp-title" style="font-size: 24px;">The Rabbit Hole</h1>
+    
+    <div id="current-goal-container" style="margin-top: 30px; text-align: center; width: 100%;">
+      <p class="rhp-subtitle">Current Goal</p>
+      <div id="goal-display" style="font-size: 18px; margin: 10px 0; font-weight: 500;">Nothing set yet.</div>
+    </div>
+
+    <button id="reset-btn" class="rhp-btn rhp-btn-secondary" style="margin-top: auto; width: 100%;">Reset Goal</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
